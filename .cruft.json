@@ -1,6 +1,6 @@
 {
   "template": "https://github.com/ai-helpers/api-cookiecutter-template",
-  "commit": "5bdb0e7dade92ac45d65bc068e6981a6f1d6d784",
+  "commit": "a72cb22d24ef77c882db9183452c094d5a39a7ef",
   "checkout": null,
   "context": {
     "cookiecutter": {
@@ -10,9 +10,10 @@
       "project_name_underscores": "api_example",
       "version": "0.1.0",
       "description": "My project description",
-      "python_version": "3.10",
-      "poetry_version": "1.8.1",
-      "_template": "https://github.com/ai-helpers/api-cookiecutter-template"
+      "python_version": "3.12",
+      "poetry_version": "2.1.3",
+      "_template": "https://github.com/ai-helpers/api-cookiecutter-template",
+      "_commit": "a72cb22d24ef77c882db9183452c094d5a39a7ef"
     }
   },
   "directory": null

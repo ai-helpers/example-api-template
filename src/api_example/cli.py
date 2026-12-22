@@ -3,9 +3,11 @@ import uvicorn
 
 from api_example.setup_logging import setup_logging
 from api_example.settings.app_settings import Settings, get_settings
+from api_example.settings.args import parse_args
 
 
 def start_api() -> None:
+    parse_args()  # Reject unknown arguments
     settings: Settings = get_settings()
     log_config: dict = setup_logging(log_level=settings.log_level)
 

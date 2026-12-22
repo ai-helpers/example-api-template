@@ -10,7 +10,6 @@ on:
     types:
       - edited
       - published
-
 permissions:
   id-token: write
   contents: read
