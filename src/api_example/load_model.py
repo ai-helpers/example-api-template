@@ -14,9 +14,10 @@ def load_model(settings: Settings):
     logger.setLevel(settings.log_level)
 
     ai_model_external_url: Union[str, pathlib.Path] = settings.ai_model_external_url
-   
-    logger.info("[API::load_model] Machine Learning (ML) model " \
-                f"pickle file: {ai_model_external_url}")
+
+    logger.info(
+        "[API::load_model] Machine Learning (ML) model " f"pickle file: {ai_model_external_url}"
+    )
 
     # Read the Pickled model from the file-system
     model_filepath = pathlib.Path(ai_model_external_url)
